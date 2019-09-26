@@ -1,8 +1,8 @@
 Documentation Numitron Clock
 ============================
 
-1. [Example](#example)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
-4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+1. [Idea](#idea)
+2. [CNC PCB](#CNC_PCB)
+3. [PCB 1.0](#tPCB_1.0)
+4. [PCB 1.1](#PCB_1.1)
 
