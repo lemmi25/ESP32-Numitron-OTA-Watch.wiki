@@ -1,10 +1,8 @@
 # Content
 
-<center>
-
-[[images/Additional/intro.gif]]
-
-</center>
+<p align="justify">
+  [[images/Additional/intro.gif]]
+</p>
 
 1. [**IDEA**](Idea.md)
 2. [**CNC PCB**](CNC.md)
