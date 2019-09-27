@@ -2,14 +2,14 @@
 
 <center>
 
-|              MAIN               |
-| :-----------------------------: |
-| ![](/images/CNC/photo_main.jpg) |
-|   ![](/images/CNC/photo1.jpg)   |
+|              MAIN              |
+| :----------------------------: |
+| [[/images/CNC/photo_main.jpg]] |
+|   [[/images/CNC/photo1.jpg]]   |
 
-|              TOP              |             BOTTOM              |
-| :---------------------------: | :-----------------------------: |
-| ![](/images/CNC/numitron.png) | ![](/images/CNC/numitron_b.png) |
+|             TOP              |             BOTTOM             |
+| :--------------------------: | :----------------------------: |
+| [[/images/CNC/numitron.png]] | [[/images/CNC/numitron_b.png]] |
 
 </center>
 
