@@ -1,7 +1,7 @@
 # Content
 
-<p align="justify">
-  [[images/Additional/intro.gif]]
+<p align="center"> 
+<img src="images/Additional/intro.gif">
 </p>
 
 1. [**IDEA**](Idea.md)
