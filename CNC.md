@@ -23,6 +23,19 @@
 
 [**CAM Data**](eagle/CNC/CNC_Numitron.zip)
 
+# Flashing
+
+In order to flash the code onto the ESP32 I used a CP2102 UART.
+Connect:
+
+| Pin CP21202 | PCB |
+| ----------- | --- |
+| Rx          | Tx  |
+| Tx          | Rx  |
+| Gnd         | Gnd |
+
+When you start flashing from **PlatformIO** press **RST** and **PRGM** Button and release one after the other (can not remember exactly which order it was, try it out). And then after flashing press the Prgm Button. Now the Programm should run. If you configuerd the **SSID** and **PSW** correct the Time on the Segments should show up.
+
 # Note
 
 The PCB you will find here will look a little bit different from my design. Since I found out that I could not use some pins on my ESP32 and had to connect it in a different way. That should not effect the design you will find here because I changed the pins and routet the needed wires new.

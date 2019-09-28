@@ -2,34 +2,36 @@
 
 Here are lists of tools and parts I jused:
 
-## Soldering
+## General
 
-|      Part      | Name  |
-| -------------- | ----- |
-| Soldering Iron | TS100 |
-|     Solder     | 0.1mm |
+| Part           | Name        |
+| -------------- | ----------- |
+| Soldering Iron | TS100       |
+| Solder         | 0.1mm       |
+| Flashing       | CP2102 UART |
+| Software       | PlatformIO  |
 
 ## CNC Milling
 
-|     Part      | Name  |
+| Part          | Name  |
 | ------------- | ----- |
 | Drilling Bit  | 0.6mm |
-| Drilling Bit  |  1mm  |
+| Drilling Bit  | 1mm   |
 | Engraving Bit | 0.1mm |
-|  Milling Bit  |  2mm  |
+| Milling Bit   | 2mm   |
 
 ## CNC PCB
 
-|            Part            |          Name          |
+| Part                       | Name                   |
 | -------------------------- | ---------------------- |
-| Wire for throughcontacting |         0.6mm          |
-|          Heatsink          | Raspberry Pi Processor |
+| Wire for throughcontacting | 0.6mm                  |
+| Heatsink                   | Raspberry Pi Processor |
 
 ## PCB 1.0
 
-|    Part     |                                        Name                                        |
+| Part        | Name                                                                               |
 | ----------- | ---------------------------------------------------------------------------------- |
-|  Heatsink   |                               Raspberry Pi Processor                               |
+| Heatsink    | Raspberry Pi Processor                                                             |
 | 2x Heatsink | [Watterott](https://shop.watterott.com/SilentStepStick-Kuehlkoerper-145-x-15-x-13) |
 
 ## BOM
