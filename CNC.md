@@ -13,7 +13,7 @@
 
 |         Schematic          |            Board            |
 | :------------------------: | :-------------------------: |
-| [[/eagle/CNC/CNC_sch.png]] | [[/images/CNC/CNC_brd.png]] |
+| [[/eagle/CNC/CNC_sch.png]] | [[/eagle/CNC/CNC_brd.png]] |
 
 </center>
 
