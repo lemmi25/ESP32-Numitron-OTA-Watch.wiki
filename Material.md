@@ -4,12 +4,13 @@ Here are lists of tools and parts I jused:
 
 ## General
 
-| Part           | Name        |
-| -------------- | ----------- |
-| Soldering Iron | TS100       |
-| Solder         | 0.1mm       |
-| Flashing       | CP2102 UART |
-| Software       | PlatformIO  |
+| Part              | Name                |
+| ----------------- | ------------------- |
+| Soldering Iron    | TS100               |
+| Solder            | 0.1mm               |
+| Flashing          | CP2102 UART         |
+| Software          | PlatformIO          |
+| PCB CNC with grbl | Bought or self made |
 
 ## CNC Milling
 
