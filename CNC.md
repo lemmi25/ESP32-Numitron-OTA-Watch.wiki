@@ -19,7 +19,7 @@
 
 # Files
 
-[Schematic, Board, Images and gcode](eagle/CNC/CNC.zip)
+[**Schematic, Board, Images and gcode**](eagle/CNC/CNC.zip)
 
 # Note
 
