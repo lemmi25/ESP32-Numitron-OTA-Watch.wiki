@@ -11,15 +11,15 @@
 | :--------------------------: | :----------------------------: |
 | [[/images/CNC/numitron.png]] | [[/images/CNC/numitron_b.png]] |
 
-|         Schematic          |            Board            |
-| :------------------------: | :-------------------------: |
+|         Schematic          |           Board            |
+| :------------------------: | :------------------------: |
 | [[/eagle/CNC/CNC_sch.png]] | [[/eagle/CNC/CNC_brd.png]] |
 
 </center>
 
 # Files
 
-<a href="eagle/CNC/numitron.brd" download>Click to Download</a>
+[**Schematic, Board, Images and gcode**](/eagle/CNC/CNC.zip)
 
 # Note
 
