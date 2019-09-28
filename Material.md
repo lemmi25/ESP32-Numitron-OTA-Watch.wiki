@@ -1,0 +1,37 @@
+# Material
+
+Here are lists of tools and parts I jused:
+
+## Soldering
+
+|      Part      | Name  |
+| :------------: | :---: |
+| Soldering Iron | TS100 |
+|     Solder     | 0.1mm |
+
+## CNC Milling
+
+|     Part      | Name  |
+| :-----------: | :---: |
+| Drilling Bit  | 0.6mm |
+| Drilling Bit  |  1mm  |
+| Engraving Bit | 0.1mm |
+|  Milling Bit  |  2mm  |
+
+## CNC PCB
+
+|            Part            |          Name          |
+| :------------------------: | :--------------------: |
+| Wire for throughcontacting |         0.6mm          |
+|          Heatsink          | Raspberry Pi Processor |
+
+## PCB 1.0
+
+|    Part     |                                        Name                                        |
+| :---------: | :--------------------------------------------------------------------------------: |
+|  Heatsink   |                               Raspberry Pi Processor                               |
+| 2x Heatsink | [Watterott](https://shop.watterott.com/SilentStepStick-Kuehlkoerper-145-x-15-x-13) |
+
+## BOM
+
+Here will follow a Project from Mouser that I will share and a list of Materials you need on the PCBs
