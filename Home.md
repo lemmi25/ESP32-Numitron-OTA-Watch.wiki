@@ -4,11 +4,6 @@
 <img src="images/Additional/intro.gif">
 </p>
 
-1. [**Material**](Material.md)
-2. [**CNC PCB**](CNC.md)
-3. [**PCB 1.0**](PCB_1.0.md)
-4. [**PCB 1.1**](PCB_1.1.md)
-
 # Numitron Clock
 
 **This is the first OTA capable Numitron watch made with an ESP32 WroverB !!! (At least the first one I have seen ;))**
