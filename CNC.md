@@ -19,6 +19,8 @@
 
 # Files
 
+<a href="eagle/CNC/numitron.brd" download>Click to Download</a>
+
 # Note
 
 The PCB you will find here will look a little bit different from my design. Since I found out that I could not use some pins on my ESP32 and had to connect it in a different way. That should not effect the design you will find here because I changed the pins and routet the needed wires new.
