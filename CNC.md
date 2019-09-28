@@ -23,6 +23,18 @@
 
 [**CAM Data**](eagle/CNC/CNC_Numitron.zip)
 
+# How to Mill ???
+
+You have to Create a two sided PCB which makes things a lottle bit more triky but more fun ;). Do not forget to level before milling top and bottom.
+
+| Gcode File                   | Info | Order of production |
+| ---------------------------- | ---- | :-----------------: |
+| Alignment Drills_cnc         | Tx   |          1          |
+| copper_top.gbr_iso_cnc       | Gnd  |  (pre leveling) 2   |
+| drill_1_16.xln_cnc           | Gnd  |          3          |
+| copper_bottom.gbr_iso_cnc    | Gnd  |  (pre leveling) 4   |
+| copper_bottom.gbr_cutout_cnc | Rx   |          5          |
+
 # Flashing
 
 In order to flash the code onto the ESP32 I used a CP2102 UART.
