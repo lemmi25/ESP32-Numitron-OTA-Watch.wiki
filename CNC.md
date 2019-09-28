@@ -19,7 +19,7 @@
 
 # Files
 
-[**Board File File**](eagle/CNC/numitron.brd)
+<a href="eagle/CNC/numitron.brd" download>Click to Download</a>
 
 # Note
 
