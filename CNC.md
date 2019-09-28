@@ -19,7 +19,7 @@
 
 # Files
 
-[**Board File File**](/eagle/CNC/numitron.sch)
+[**Board File File**](eagle/CNC/numitron.brd)
 
 # Note
 
