@@ -11,13 +11,19 @@
 | :--------------------------: | :----------------------------: |
 | [[/images/1.0/numitron.png]] | [[/images/1.0/numitron_b.png]] |
 
+|         Schematic          |           Board            |
+| :------------------------: | :------------------------: |
+| [[/eagle/1.0/1.0_sch.png]] | [[/eagle/1.0/1.0_brd.png]] |
+
 </center>
 
 # Files
 
-[**Schematic, Board, Images and gcode**](eagle/CNC/CNC.zip)
+[**Schematic, Board, Images and gcode**](eagle/1.0/1.0.zip)
 
-[**CAM Data**](eagle/CNC/CNC_Numitron.zip)
+[**CAM Data**](eagle/CNC/1.0_Numitron.zip)
+
+[**STL for Case**](https://www.thingiverse.com/thing:3886605)
 
 ## Issue
 
