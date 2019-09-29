@@ -37,4 +37,8 @@ Here are lists of tools and parts I jused:
 
 ## BOM
 
-Here will follow a Project from Mouser that I will share and a list of Materials you need on the PCBs
+Not complete but most Parts 
+
+https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=97180e14ba
+
+
