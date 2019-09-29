@@ -23,9 +23,9 @@
 
 [**CAM Data**](eagle/CNC/CNC_Numitron.zip)
 
-# How to Mill ???
+# How to Mill
 
-You have to Create a two sided PCB which makes things a lottle bit more triky but more fun ;). Do not forget to level before milling top and bottom.
+You have to Create a two sided PCB which makes things a lottle bit more triky but more fun ;). Do not forget to level before milling top and bottom. I created the gcode with [flatcam](http://flatcam.org/). For milling I build my one CNC machine (if you are interested in the project mail me :)) and used [bCNC](https://github.com/vlachoudis/bCNC) for sending gcode to [grbl](https://github.com/grbl/grbl/wiki) on my ArduinoUNO.
 
 | Gcode File                   | Info | Order of production |
 | ---------------------------- | ---- | :-----------------: |

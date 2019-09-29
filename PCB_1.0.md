@@ -13,17 +13,12 @@
 
 </center>
 
-## How to use example
+## Issue
 
-### Configure the project
+First things first. Sorry but I found a mistake on my PCB design. Here is an image that is showing you to tracks that are connected. This should not be the case. Please use a boxcutter to sepereate the two. If you do not have a calm hand use a wire after seperating the two.
 
-First of all clone the project (In this project I used PlatformIO for development)
+[[/images/1.0/numitron_clock_mistake1.jpg]]
 
-```
-git clone
-cd
-```
+## Further instructions
 
-### Build and Flash
-
-Build the project and flash it to the board, then run monitor tool to view serial output:
+Please have a look at the CNC page. How to flash the firmeware on the ESP32 will be explained in there.
