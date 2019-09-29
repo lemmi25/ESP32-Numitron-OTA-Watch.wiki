@@ -11,9 +11,9 @@
 | :--------------------------: | :----------------------------: |
 | [[/images/CNC/numitron.png]] | [[/images/CNC/numitron_b.png]] |
 
-|         Schematic          |           Board            |
-| :------------------------: | :------------------------: |
-| [[/eagle/CNC/CNC_sch.png]] | [[/eagle/CNC/CNC_brd.png]] |
+|         Schematic          | 
+| :------------------------: | 
+| [[/eagle/CNC/CNC_sch.png]] |
 
 </center>
 
