@@ -19,6 +19,10 @@ First things first. Sorry but I found a mistake on my PCB design. Here is an ima
 
 [[/images/1.0/numitron_clock_mistake1.jpg]]
 
+## Heat Sink
+
+Please attache 2 Watterott heat sinks at the back of the PCB (of AMS1117) and one (Raspberry Pi heatsink) on top of the AMS1117. 
+
 ## Further instructions
 
 Please have a look at the CNC page. How to flash the firmeware on the ESP32 will be explained in there.
