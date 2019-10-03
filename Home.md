@@ -10,7 +10,9 @@
 
 # List of Content 
 
-[CNC Milled PCB](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/CNC)
+1. [CNC PCB](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/CNC)
+2. [PCB 1.0](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/PCB_1.0)
+3. [PCB 2.0](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/PCB_2.0)
 
 This simple example provides
 
