@@ -23,7 +23,7 @@ This simple example provides
 
 # Known issues
 
-- Clock is getting very hot -> due to AMS1117 if sufficient cooling is provided it should not be a problem. Will use a [buck converter](https://github.com/lemmi25/EagleParts/tree/master/design%20blocks) in future PCB 1.1 design.
+- Clock is getting very hot -> due to AMS1117 if sufficient cooling is provided it should not be a problem. Will use a [Step-Down Converter](https://github.com/lemmi25/EagleParts/tree/master/design%20blocks) in future PCB 1.1 design.
 
 Use this as a template for your projects it can be very handy in various ways ;). Please let me know if you have anything to improve or commit.
 
