@@ -8,18 +8,17 @@
 
 **This is the first OTA capable Numitron watch made with an ESP32 WroverB !!! (At least the first one I have seen ;))**
 
-# List of Content 
+# List of Content (Projects)
 
 1. [**CNC PCB**](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/CNC)
 2. [**PCB 1.0**](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/PCB_1.0)
 3. [**PCB 2.0**](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/PCB_2.0)
 
-This simple example provides
-
 - Gerber Files for a Numitron Clock and generated GCode (with flatcam) for milling a PCB (with grbl)
 - Code provides a driver for the watch (can be found in the repository)
 - Numitron Clock made for CNC milling (larger PCB and wider tracks for milling)
 - Small PCB profesional manufactured not CNC capable (maybe if you have a LPKF or something it is possible ;))
+- BOM, Schematics and Boards are provided in specific Project description
 
 # Features
 
