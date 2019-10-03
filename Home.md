@@ -10,7 +10,7 @@
 
 # List of Content 
 
-[test](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/Material)
+[CNC Milled PCB](https://github.com/lemmi25/ESP32-Numitron-OTA-Watch/wiki/CNC)
 
 This simple example provides
 
