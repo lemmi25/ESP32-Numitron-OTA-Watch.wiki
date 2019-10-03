@@ -37,6 +37,11 @@ Here are lists of tools and parts I jused:
 
 ## BOM
 
+| Project     | Parts                                                                               |
+| ----------- | ---------------------------------------------------------------------------------- |
+| CNC         | [Mouser Project](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=97180e14ba)                                                            |
+| PCB 1.0     | [Watterott](https://shop.watterott.com/SilentStepStick-Kuehlkoerper-145-x-15-x-13) |
+
 [Mouser Project](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=97180e14ba)
 
 Missing Parts are the 4x [Numitorns](http://www.tube-tester.com/sites/nixie/data/IV-9/iv-9.htm), 1x [ON/OFF](https://www.alibaba.com/product-detail/NEW-ORIGINAL-handle-SS12D03G3-3p2t-90_60638563576.html) Switch, 3x [S2B-PH-SM4-TB](https://www.voelkner.de/products/697323/JST-Einbau-Stiftleiste-Standard-PH-Polzahl-Gesamt-2-Rastermass-2mm-S2B-PH-SM4-TB-LF-SN.html?ref=43&gclid=EAIaIQobChMIic6mu5X25AIV1ud3Ch2b0w_iEAQYASABEgIvrfD_BwE) and 4x [GS 16 IC-Sockel](https://www.reichelt.de/ic-sockel-16-polig-doppelter-federkontakt-gs-16-p8208.html?PROVID=2788&gclid=EAIaIQobChMIs5jA6Lv45AIVgcreCh34XAt-EAQYAiABEgJsSPD_BwE&&r=1).
