@@ -12,7 +12,9 @@ Here are lists of tools and parts I jused:
 | Software          | PlatformIO          |
 | PCB CNC with grbl | Bought or self made |
 
-## CNC Milling
+## Project CNC 
+
+# Milling
 
 | Part          | Name  |
 | ------------- | ----- |
@@ -21,14 +23,16 @@ Here are lists of tools and parts I jused:
 | Engraving Bit | 0.1mm |
 | Milling Bit   | 2mm   |
 
-## CNC PCB
+# Consumable Material
 
 | Part                       | Name                   |
 | -------------------------- | ---------------------- |
 | Wire for throughcontacting | 0.6mm                  |
 | Heatsink                   | Raspberry Pi Processor |
 
-## PCB 1.0
+## Project PCB 1.0
+
+# Consumable Material
 
 | Part        | Name                                                                               |
 | ----------- | ---------------------------------------------------------------------------------- |
